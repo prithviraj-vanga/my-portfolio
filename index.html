@@ -1,0 +1,278 @@
+<html>
+
+<head>
+    <title>
+        Porfolio
+    </title>
+
+</head>
+<style>
+    header {
+        display: flex;
+        justify-content: space-between;
+        position: fixed;
+        gap: 40px;
+        height: 65px;
+        width: 100%;
+        background: rgb(26, 26, 36);
+        box-shadow: 9px 11px 5px rgb(168, 159, 159);
+        top: 0;
+        left: 0;
+        margin-bottom: 7%;
+
+    }
+
+    img {
+        border-radius: 40px;
+        box-shadow: 7px 5px 5px rgb(49, 49, 49);
+        transition: all 30ms ease;
+
+    }
+
+    body {
+        background: linear-gradient(rgb(71, 71, 92), rgb(201, 199, 199), rgb(80, 95, 80), rgb(145, 145, 211));
+        color: white;
+    }
+
+    .menu {
+        display: flex;
+
+        margin: 1px;
+
+
+    }
+
+    .menu div {
+        margin: 30px;
+        transition: all 0.4s ease;
+    }
+
+    .menu div:hover {
+        border-radius: 10%;
+        background-color: rgb(71, 71, 92);
+        transform: scaleY(1.1);
+    }
+
+    h1 {
+        font-weight: bold;
+        text-shadow: 0px 3px 4px rgb(179, 58, 58);
+    }
+
+    h1::before {
+        content: "  ";
+        color: blue;
+        width: max-content;
+    }
+
+    h1:hover,
+    img:hover {
+        transform: scale(1.07);
+        box-shadow: 7px 5px 5px rgb(17, 17, 17);
+        text-align: center;
+    }
+
+    p {
+        font-size: 20px;
+    }
+
+    a {
+        text-decoration: none;
+        color: rgb(19, 18, 18);
+
+    }
+
+    #home,
+    #about,
+    #contact,
+    #skills,
+    #projects {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        margin: 3%;
+        grid-gap: 7%;
+        padding-top: 160px;
+        padding-bottom: 170px;
+        margin-top: 19%;
+        margin-bottom: 5%;
+
+    }
+
+    .a3 {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-gap: 4%;
+        margin-right: 2%;
+
+    }
+
+
+    .r1,
+    .r2 {
+        height: 200px;
+        width: 90%;
+        border-radius: 20%;
+        background: whitesmoke;
+        padding: 15px;
+        color: black;
+    }
+
+    .menu a {
+        color: white;
+
+    }
+
+    @media(max-width:768) {
+
+        #home,
+        #about,
+        #contact,
+        #skills,
+        #projects {
+            margin-top: 90%;
+            margin-bottom: 90%;
+        }
+
+        .a3 {
+            grid-gap: 20%;
+            height: auto;
+            width: max-content;
+        }
+
+        .r1,
+        .r2 {
+            font-size: 14px;
+            margin: 3%;
+        }
+    }
+</style>
+<header>
+    <img alt="psv logo" src="favicon.png" width="60px" height="60px">
+    <h1> Prithviraj .S. Vanga </h1>
+    <div class="menu">
+        <div><a href="#home"> Home </a><br><br></div>
+        <div> <a href="#about"> About </a><br><br></div>
+        <div><a href="#projects"> Projects </a><br><br></div>
+        <div><a href="#skills"> Skills </a><br><br></div>
+        <div> <a href="#contact"> Contact </a><br><br></div>
+    </div>
+</header>
+<br>
+<br>
+
+<body>
+    <div id="home">
+        <div class="h1">
+            <img src="psv.jpeg" height="500" width="620">
+        </div>
+        <div class="h2">
+            <h1>
+                Portfolio
+            </h1>
+            <p> I am Prithviraj Vanga</p><br>
+            <p> Student of GPS | A tech inthusiast</p>
+        </div>
+    </div>
+    <div id="about">
+        <div class="a1">
+            <img src="i4.jpg" height="400" width="620px">
+        </div>
+        <div class="a2">
+            <h1>
+                About me
+            </h1>
+            <p> I am an inquisitive student learning web designing and programming</p><br>
+            <div class="a3">
+                <div class="r1">
+                    <h3> Learning </h3>
+                    <p> Studying diploma in <b>Computer Technology </b>
+                        from G. P. Solapur</p>
+                </div>
+                <div class="r2">
+                    <h3> My Hobbies </h3>
+                    <ul>
+                        <li> Reading Books</li><br>
+
+                        <li> Laerning New Skills</li><br>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <div id="skills">
+        <div class="a1">
+            <img src="i3.jpg" height="400px" width="620px">
+        </div>
+        <div class="a2">
+            <h1>
+                Skills
+            </h1>
+            <p> My technical and professional skills</p><br>
+            <div class="a3">
+                <div class="r1">
+                    <h3> Technical </h3>
+                    <p> HTML, CSS, JAVA SCRIPT, C PROGRAMMING , LINUX, MS OFFICE</p>
+                </div>
+                <div class="r2">
+                    <h3> Non- Technical Skills </h3>
+                    <ul>
+                        <li> Communication </li><br>
+                        <li> Hardworking </li><br>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="projects">
+        <div class="a1">
+            <img src="i2.jpeg" height="400px" width="620px">
+        </div>
+        <div class="a2">
+            <h1>
+                My Projects
+            </h1>
+            <p> My Few tech works</p><br>
+            <div class="a3">
+                <div class="r1">
+                    <h3> C Based </h3>
+                    <p> Program to check whether user can vote or not</p>
+                </div>
+                <div class="r2">
+                    <h3> Websites </h3>
+                    <ul type="circle">
+                        <li>My Code:Clearning Web</li><br>
+                        <li><a href="https://eclectic-wisp-d88549.netlify.app/">Let's Speak Up:A Complaint REgistration
+                                WeB</a> </li><br>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    <div id="contact">
+        <div class="a1">
+            <img src="i1.webp" height="400px" width="620px">
+        </div>
+        <div class="a2">
+            <h1>
+                My Contact
+            </h1>
+            <p> Follow me at </p><br>
+            <div class="a3">
+                <div class="r1">
+                    <a href="https://www.linkedin.com/in/prithviraj-vanga-5b5201390?utm_source=share&utm_
+                        campaign=share_via&utm_content=profile&utm_medium=android_app">
+                        <h3> LinkedIn </h3>
+                    </a>
+                </div>
+                <div class="r2">
+                    <p> 📧 vangaprithvi@gmail.com </p><br>
+                    <p>🕿 9075021359 </p><br>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
